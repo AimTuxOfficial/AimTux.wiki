@@ -8,7 +8,7 @@ Welcome to the AimTux wiki!
 **Can I get Overwatch banned for using this cheat?**
 
 *Yes*,
-The best way to avoid this is to queue with people you know won't report you, and play 2 games on an account a 24 hour period, or try and hide it.
+The best way to avoid this is to queue with people you know won't report you, and play 2 games on an account in a 24 hour period, or try and hide it.
 An easy way to hide your hacks is to turn ON vis check in the visuals settings, this will hide all enemies until you can see them.
 
 **Can I share and download configs?**
