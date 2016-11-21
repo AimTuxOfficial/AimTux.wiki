@@ -13,6 +13,6 @@ An easy way to hide your hacks is to turn ON vis check in the visuals settings, 
 
 **Can I share and download configs?**
 
-*Yes*, they're stored at `~/.steam/steam/steamapps/common/Counter-Strike\ Global\ Offensive/` (unless you've changed your CSGO installation location).
+*Yes*, they're stored at `~/.config/AimTux`.
 
 
