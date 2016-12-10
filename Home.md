@@ -7,7 +7,7 @@ Just because the game updated, does NOT mean the cheat is detected. Read below. 
 
 There may be circumstances where a developer will need to update bone ID's and potentially other things, but unless you read somewhere "Valve bring VAC to Linux!" via some news source or Valve themselves, AimTux will NOT be detected, and from an injection / code manipulation side of things, will ALWAYS be safe to use until that day.
 
-This does **NOT** mean you cannot receive and Overwatch ban. Overwatch works COMPLETELY different from VAC and is based on reports you receive in-game. You will only receive and Overwatch ban if YOU are an idiot.
+This does **NOT** mean you cannot receive an Overwatch ban. Overwatch works COMPLETELY different from VAC and is based on reports you receive in-game. You will only receive an Overwatch ban if YOU are an idiot.
 
 
 
