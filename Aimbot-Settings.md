@@ -21,7 +21,7 @@ By default, as you +ATTACK (by default, when you shoot from your weapon), it wil
 + Aimbot will only be active if the aimkey is being held. Ways to use this can be a second fire key that toggles the aimbot settings while a normal fire key which does not toggle it. 
 
 ### Casual / DM Only
-+ If you are playing Casual or Deathmatch, it is recommended to turn on AimStep. This adds a delay to the Aimbot and prevents a VAC Authentication Error. Please keep in mind that this is NOT a VAC Ban, but a error. If you by chance get this error, you will need to restart CS:GO and Steam.
++ If you are playing Casual or Deathmatch, it is recommended to turn on AimStep. This breaks the aim into smaller pieces to the Aimbot and prevents a VAC Authentication Error. Please keep in mind that this is NOT a VAC Ban, but a error. If you by chance get this error, you will need to restart CS:GO and Steam.
 
 ### Other
 + Auto Pistol will allow you to hold your fire key and shoot rapidly.
