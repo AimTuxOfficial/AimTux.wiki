@@ -16,7 +16,7 @@ AimTux's settings can be customised to preference. It's whether you want to hide
 [Currently being constructed]
 
 * [Aimbot](https://github.com/McSwaggens/AimTux/wiki/Aimbot-Settings)
-* [Triggerbot]
+* [Triggerbot](https://github.com/McSwaggens/AimTux/wiki/Triggerbot-Settings)
 * [Visuals]
 * [HvH]
 * [Misc]
