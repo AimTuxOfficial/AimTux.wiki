@@ -1,4 +1,14 @@
-Welcome to the AimTux wiki!
+# Welcome to AimTux Wiki!
+
+Here you can find information relevant to AimTux; a open source cheat built in C++ for Counter-Strike: Global Offensive.
+
+
+## What is AimTux?
+
+AimTux is a free open source cheat built in C++ for CS:GO. It's designed for Linux Operating Systems which makes it VAC-undetectable. AimTux gives you flexibility on various of hacks including Aimbot, Triggerbot, Visual Hacks, Hack VS Hack (HvH) and many other miscellaneous tools like a Skin Changer. It includes a imgui which can be opened ingame to toggle various settings AimTux offers. AimTux also includes a Configuration System which allows you to save certain settings and kept to load for a later time, you are able to save multiple configs for various environments and scenarios.
+
+## How do I install AimTux?
+Follow along the installation process [here](https://github.com/McSwaggens/AimTux#compiling)
 
 ## FAQ
 
@@ -15,5 +25,14 @@ An easy way to hide your hacks is to turn ON vis check in the visuals settings, 
 **Can I share and download configs?**
 
 *Yes*, they're stored at `~/.config/AimTux`.
+
+
+# AimTux Settings
+
+AimTux's settings can be customized to preference. It's whether you want to hide hacking from others while having the upper advantage to blatantly hacking and having the clear advantage.
+
+* [Aimbot](https://github.com/McSwaggens/AimTux/wiki/Aimbot-Settings)
+
+
 
 
