@@ -13,7 +13,13 @@ Follow along the installation process [here](https://github.com/McSwaggens/AimTu
 
 AimTux's settings can be customized to preference. It's whether you want to hide hacking from others while having the upper advantage to blatantly hacking and having the clear advantage.
 
+[Currently being constructed]
+
 * [Aimbot](https://github.com/McSwaggens/AimTux/wiki/Aimbot-Settings)
+* [Triggerbot]
+* [Visuals]
+* [HvH]
+* [Misc]
 
 ## FAQ
 
