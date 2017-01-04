@@ -1,17 +1,17 @@
 # Welcome to AimTux Wiki!
 
-Here you can find information relevant to AimTux; a open source cheat built in C++ for Counter-Strike: Global Offensive.
+Here you can find information relevant to AimTux; an open source cheat built in C++ for Counter-Strike: Global Offensive.
 
 ## What is AimTux?
 
-AimTux is a free open source cheat built in C++ for CS:GO. It's designed for Linux Operating Systems which makes it VAC-undetectable. AimTux gives you flexibility on various of hacks including Aimbot, Triggerbot, Visual Hacks, Hack VS Hack (HvH) and many other miscellaneous tools like a Skin Changer. It includes a imgui which can be opened ingame to toggle various settings AimTux offers. AimTux also includes a Configuration System which allows you to save certain settings and kept to load for a later time, you are able to save multiple configs for various environments and scenarios.
+AimTux is a free open source cheat for Linux-based ooerating systems which makes it VAC undetectable at the time of writing. AimTux gives you flexibility on a variety of features including Aimbot, Triggerbot, Visual hacks, Hack vs. Hack (HvH) and many other miscellaneous tools like a Skin Changer. It includes a graphical interface which can be opened in-game to toggle various settings. AimTux also includes a configuration system which allows you to save and load settings for later usage. You are also able to save multiple configurations for various environments and scenarios.
 
 ## How do I install AimTux?
 Follow along the installation process [here](https://github.com/McSwaggens/AimTux#compiling)
 
 ## AimTux Settings
 
-AimTux's settings can be customized to preference. It's whether you want to hide hacking from others while having the upper advantage to blatantly hacking and having the clear advantage.
+AimTux's settings can be customised to preference. It's whether you want to hide hacking from others while having the upper advantage to blatantly hacking and having the clear advantage.
 
 [Currently being constructed]
 
