@@ -1,4 +1,4 @@
-## Aimbot
+# Aimbot
 ![](https://i.imgur.com/KaMKDQ9.jpg)
 Aimbot is one of the main tools of AimTux. It consists of an aim advantage which locks on to a target's parts which go from the Head to the Legs.
 By default, as you +ATTACK (by default, when you shoot from your weapon), it will toggle with the conditions you have given. 
