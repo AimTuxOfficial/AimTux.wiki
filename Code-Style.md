@@ -1,12 +1,12 @@
 # Code Style
 
-If you want your to be accepted into AimTux make sure your code style is as follows:
+If you want your pull request to be accepted into AimTux make sure your code style is as follows:
 
 ====================
 
 ## Use tabs instead of spaces
 
-If you're IDE/editor isn't defaulting to tabs please change it to do so.
+If your IDE/editor isn't defaulting to tabs please change it to do so.
 
 ## Pascal Case
 
@@ -51,7 +51,7 @@ void Something(int somethingOther);
 
 Preprocessor names should be in all caps as standard in C/C++.
 
-All preprocessors should be on the bottom of the line.
+All preprocessors shouldn't be indented.
 
 ```C++
 #define MY_PREPROCESSOR_NAME true
